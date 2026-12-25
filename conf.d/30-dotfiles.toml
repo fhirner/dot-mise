@@ -5,9 +5,30 @@
 # Shell & prompt
 "~/.config/fish/config.fish" = { source = "../dotfiles/.config/fish/config.fish", mode = "symlink" }
 "~/.config/fish/fish_plugins" = { source = "../dotfiles/.config/fish/fish_plugins", mode = "symlink" }
-"~/.config/fish/conf.d/fzf.fish" = { source = "../dotfiles/.config/fish/conf.d/fzf.fish", mode = "symlink" }
 "~/.config/starship.toml" = { source = "../dotfiles/.config/starship.toml", mode = "symlink" }
 
 # Window management
 "~/.config/yabai/yabairc" = { source = "../dotfiles/.config/yabai/yabairc", mode = "symlink" }
 "~/.config/skhd/skhdrc" = { source = "../dotfiles/.config/skhd/skhdrc", mode = "symlink" }
+
+[bootstrap.hooks.post-dotfiles]
+description = "Install missing Fisher plugins from ~/.config/fish/fish_plugins"
+run = """
+command -v fish >/dev/null 2>&1 || exit 0
+fish -c '
+  test -f ~/.config/fish/fish_plugins || exit 0
+  if not functions -q fisher
+    curl -fsSL https://raw.githubusercontent.com/jorgebucaran/fisher/main/functions/fisher.fish | source
+    fisher update
+  else
+    set -l wanted (string match -r "^[^#\\s]+" < ~/.config/fish/fish_plugins | string trim)
+    set -l installed (fisher list)
+    for p in $wanted
+      if not contains -- $p $installed
+        fisher update
+        break
+      end
+    end
+  end
+'
+"""
