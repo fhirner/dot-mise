@@ -6,9 +6,12 @@
 node = "26.15.1"
 uv = "0.14.0"
 
-# Node-based CLIs (carried over from ~/.config/mise/config.toml)
+# Agent CLIs
 "npm:@earendil-works/pi-coding-agent" = "1.11.0"
 "npm:@getpaseo/cli" = "0.22.4"
+claude-code = "2.1.358"
+antigravity-cli = "1.6.4"
+"pypi:mistral-vibe" = "3.2.9"
 
 # Shell & navigation
 fzf = "0.76.0"
@@ -18,14 +21,12 @@ starship = "1.28.1"
 zellij = "0.46.2"
 
 # Editors
-neovim = "0.13.0"
 helix = "25.07.1"
 
 # Data & DevOps CLIs
-jq = "1.8.2"
 yq = "4.55.1"
 gh = "2.108.0"
 crane = "0.22.1"
 
 # Utilities
-yt-dlp = "2026.12.12"
+doggo = "1.5.0"

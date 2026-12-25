@@ -20,9 +20,11 @@
 "brew:git" = "latest"
 "brew:git-gui" = "latest"
 "brew:gnu-sed" = "latest"
+"brew:jq" = "latest"
 "brew:mas" = "latest"
 "brew:mise" = "latest"
 "brew:moreutils" = "latest"
+"brew:neovim" = "latest"
 "brew:tree" = "latest"
 "brew:watch" = "latest"
 "brew:wget" = "latest"
@@ -37,13 +39,13 @@
 
 # Networking, media & misc
 "brew:btop" = "latest" # aqua:aristocratos/btop only ships linux builds
-"brew:dog" = "latest"
 "brew:ffmpeg" = "latest"
 "brew:immich-go" = "latest"
 "brew:iperf3" = "latest"
 "brew:nmap" = "latest"
 "brew:teamookla/speedtest/speedtest" = "latest"
 "brew:unhappychoice/tap/gittype" = "latest"
+"brew:yt-dlp" = "latest"
 
 # --- Homebrew casks ---
 # Browsers
@@ -53,10 +55,8 @@
 "brew-cask:waterfox" = "latest"
 
 # Terminals, editors & dev tools
-"brew-cask:antigravity-cli" = "latest"
 "brew-cask:charles" = "latest"
 "brew-cask:claude" = "latest"
-"brew-cask:claude-code@latest" = "latest"
 "brew-cask:cmux" = "latest"
 "brew-cask:herdr-app" = "latest"
 "brew-cask:hex-fiend" = "latest"
