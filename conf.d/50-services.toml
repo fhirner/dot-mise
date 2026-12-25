@@ -22,6 +22,11 @@ stdout_path = "/tmp/skhd.out.log"
 stderr_path = "/tmp/skhd.err.log"
 environment = { PATH = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin" }
 
+[bootstrap.macos.launchd.agents.ghostty]
+program = "/usr/bin/open"
+args = ["-g", "-a", "/Applications/Ghostty.app"]
+run_at_load = true
+
 # Optional: remap Caps Lock -> Escape at login (disabled because fh-mac currently has no hidutil mapping).
 # [bootstrap.macos.launchd.agents.caps-to-esc]
 # program = "/usr/bin/hidutil"

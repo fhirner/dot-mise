@@ -39,5 +39,7 @@ yabai -m rule --add app="Stickies" manage=off
 yabai -m rule --add app="^Cryptomator$" manage=off
 yabai -m rule --add app="Obsidian" title="^Settings.*" manage=off
 yabai -m signal --add event=window_created action="yabai -m query --windows --window $YABAI_WINDOW_ID | jq -e '.\"can-resize\"' || yabai -m window $YABAI_WINDOW_ID --toggle float"
+yabai -m signal --add app='^Ghostty$' event=window_created action='yabai -m space --layout bsp'
+yabai -m signal --add app='^Ghostty$' event=window_destroyed action='yabai -m space --layout bsp'
 
 echo "yabai configuration loaded.."

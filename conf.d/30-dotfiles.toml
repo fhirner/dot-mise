@@ -12,6 +12,9 @@
 "~/.config/git/ignore" = { source = "../dotfiles/.config/git/ignore", mode = "symlink" }
 "~/.ssh/config" = { source = "../dotfiles/.ssh/config", mode = "symlink" }
 
+# Terminal
+"~/.config/ghostty/config" = { source = "../dotfiles/.config/ghostty/config", mode = "symlink" }
+
 # Window management
 "~/.config/yabai/yabairc" = { source = "../dotfiles/.config/yabai/yabairc", mode = "symlink" }
 "~/.config/skhd/skhdrc" = { source = "../dotfiles/.config/skhd/skhdrc", mode = "symlink" }

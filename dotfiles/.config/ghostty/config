@@ -1,0 +1,19 @@
+# Start silently in the background so global hotkeys are always ready
+initial-window = false
+quit-after-last-window-closed = false
+
+# Keep Ghostty alive on Cmd+Q (close windows instead); Cmd+Opt+Q or menu bar quits
+keybind = super+q=close_all_windows
+keybind = super+alt+q=quit
+
+# Global new window (replaces skhd `alt - return : iterm`)
+keybind = global:alt+enter=new_window
+
+# Quick terminal overlay (top, full-width, 50% height, translucent blur)
+keybind = global:ctrl+space=toggle_quick_terminal
+quick-terminal-position = top
+quick-terminal-size = 50%
+quick-terminal-autohide = true
+quick-terminal-animation-duration = 0
+background-opacity = 0.85
+background-blur = 20
