@@ -12,8 +12,9 @@
 "~/.config/git/ignore" = { source = "../dotfiles/.config/git/ignore", mode = "symlink" }
 "~/.ssh/config" = { source = "../dotfiles/.ssh/config", mode = "symlink" }
 
-# Terminal
+# Terminal & launcher
 "~/.config/ghostty/config" = { source = "../dotfiles/.config/ghostty/config", mode = "symlink" }
+"~/.config/vicinae/settings.json" = { source = "../dotfiles/.config/vicinae/settings.json", mode = "symlink" }
 
 # Window management
 "~/.config/yabai/yabairc" = { source = "../dotfiles/.config/yabai/yabairc", mode = "symlink" }

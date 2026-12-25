@@ -1,0 +1,247 @@
+// This configuration is merged with the default vicinae configuration file, which you can obtain by running the `vicinae config default` command.
+// Every item defined in this file takes precedence over the values defined in the default config or any other imported file.
+//
+// You can make manual edits to this file, however you should keep in mind that this file may be written to by vicinae when a configuration change is made through the GUI.
+// When that happens, any custom comments or formatting will be lost.
+//
+// If you want to maintain a configuration file with your own comments and formatting, you should create a separate file and add it to the 'imports' array.
+//
+// Learn more about configuration at https://docs.vicinae.com/config
+
+{
+   "$schema": "https://vicinae.com/schemas/config.json",
+   "close_on_focus_loss": true,
+   "favicon_service": "none",
+   "search_files_in_root": true,
+   "input_server": {
+      "enabled": false
+   },
+   "tray": {
+      "enabled": false
+   },
+   "global_shortcuts": {
+      "toggle": "control+SPACE"
+   },
+   "theme": {
+      "dark": {
+         "name": "elementary-dark"
+      }
+   },
+   "font": {
+      "normal": {
+         "family": "system"
+      }
+   },
+   "telemetry": {
+      "system_info": false
+   },
+   "launcher_window": {
+      "compact_mode": {
+         "enabled": true
+      },
+      "material": "liquid_glass",
+      "opacity": 0.7,
+      "rounding": 26
+   },
+   "favorites": [],
+   "providers": {
+      "@tonka3000/store.raycast.homeassistant": {
+         "enabled": false,
+         "preferences": {
+            "usePing": true,
+            "ignorecerts": false,
+            "showEntityId": false,
+            "camerarefreshinterval": "3000"
+         }
+      },
+      "ai": {
+         "enabled": false
+      },
+      "ai-commands": {
+         "enabled": false
+      },
+      "apple-shortcuts": {
+         "enabled": false
+      },
+      "browser-extension": {
+         "enabled": false
+      },
+      "clipboard": {
+         "enabled": false
+      },
+      "core": {
+         "entrypoints": {
+            "manage-fallback": {
+               "enabled": false
+            },
+            "open-config-file": {
+               "enabled": false
+            },
+            "open-default-config": {
+               "enabled": false
+            },
+            "reload-scripts": {
+               "enabled": false
+            },
+            "report-bug": {
+               "enabled": false
+            },
+            "show-logs": {
+               "enabled": false
+            },
+            "sponsor": {
+               "enabled": false
+            }
+         }
+      },
+      "developer": {
+         "enabled": false
+      },
+      "dictation": {
+         "enabled": false
+      },
+      "font": {
+         "enabled": false
+      },
+      "macos-settings": {
+         "entrypoints": {
+            "com.apple.AirDrop-Handoff-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Appearance-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Battery-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.CD-DVD-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.ClassKit-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Classroom-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.ControlCenter-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Coverage-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Family-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.FollowUpSettings.FollowUpSettingsExtension": {
+               "enabled": false
+            },
+            "com.apple.Game-Center-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Game-Controller-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.HeadphoneSettings": {
+               "enabled": false
+            },
+            "com.apple.Home.PrivacySettingsExtension": {
+               "enabled": false
+            },
+            "com.apple.Internet-Accounts-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Keyboard-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Lock-Screen-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Print-Scan-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Profiles-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Screen-Time-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.SecurityImprovements-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Siri-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Spotlight-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Startup-Disk-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.SystemProfiler.AboutExtension": {
+               "enabled": false
+            },
+            "com.apple.Touch-ID-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Trackpad-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.Transfer-Reset-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.WalletSettingsExtension": {
+               "enabled": false
+            },
+            "com.apple.Wallpaper-Settings.extension": {
+               "enabled": false
+            },
+            "com.apple.settings.Storage": {
+               "enabled": false
+            },
+            "com.apple.systempreferences.AppleIDSettings": {
+               "enabled": false
+            }
+         }
+      },
+      "manage-shortcuts": {
+         "enabled": false
+      },
+      "notes": {
+         "enabled": false
+      },
+      "power": {
+         "entrypoints": {
+            "logout": {
+               "enabled": false
+            },
+            "power-off": {
+               "enabled": false
+            },
+            "reboot": {
+               "enabled": false
+            }
+         }
+      },
+      "screenshots": {
+         "enabled": false
+      },
+      "scripts": {
+         "enabled": false
+      },
+      "shortcuts": {
+         "enabled": false
+      },
+      "snippets": {
+         "enabled": false
+      },
+      "system": {
+         "enabled": false
+      },
+      "theme": {
+         "enabled": false
+      },
+      "wm": {
+         "enabled": false
+      }
+   }
+}

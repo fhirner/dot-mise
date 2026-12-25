@@ -84,8 +84,8 @@
 "brew-cask:mailmate@beta" = "latest"
 "brew-cask:netnewswire" = "latest"
 "brew-cask:obsidian" = "latest"
-"brew-cask:raycast" = "latest"
 "brew-cask:thunderbird" = "latest"
+"brew-cask:vicinae" = "latest"
 "brew-cask:whatsapp" = "latest"
 
 # Utilities & QuickLook
