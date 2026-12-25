@@ -1,0 +1,4 @@
+# Read before mise loads config files, enabling OS-scoped env files
+# (e.g. conf.d/*.macos.toml, conf.d/*.linux.toml) automatically.
+auto_env = true
+env_conf_d = true

@@ -1,0 +1,29 @@
+# macOS LaunchAgents managed by mise (`~/Library/LaunchAgents/dev.mise.<name>.plist`).
+#
+# NOTE: On fh-mac right now, `com.asmvik.yabai` and `homebrew.mxcl.skhd` are already
+# loaded directly. Before running `mise bootstrap macos launchd-agents apply`, unload
+# the existing plists so you don't run duplicate instances:
+#   launchctl bootout gui/(id -u) ~/Library/LaunchAgents/com.asmvik.yabai.plist
+#   launchctl bootout gui/(id -u) ~/Library/LaunchAgents/homebrew.mxcl.skhd.plist
+
+[bootstrap.macos.launchd.agents.yabai]
+program = "/opt/homebrew/bin/yabai"
+run_at_load = true
+keep_alive_on_failure = true
+stdout_path = "/tmp/yabai.out.log"
+stderr_path = "/tmp/yabai.err.log"
+environment = { PATH = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin" }
+
+[bootstrap.macos.launchd.agents.skhd]
+program = "/opt/homebrew/bin/skhd"
+run_at_load = true
+keep_alive = true
+stdout_path = "/tmp/skhd.out.log"
+stderr_path = "/tmp/skhd.err.log"
+environment = { PATH = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin" }
+
+# Optional: remap Caps Lock -> Escape at login (disabled because fh-mac currently has no hidutil mapping).
+# [bootstrap.macos.launchd.agents.caps-to-esc]
+# program = "/usr/bin/hidutil"
+# args = ["property", "--set", '{"UserKeyMapping":[{"HIDKeyboardModifierMappingSrc":0x700000039,"HIDKeyboardModifierMappingDst":0x700000029}]}']
+# run_at_load = true

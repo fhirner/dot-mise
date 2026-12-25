@@ -1,0 +1,15 @@
+# Global mise configuration for fh-mac.
+# Modular sections live in conf.d/.
+
+[settings]
+experimental = false
+pin = true
+python.uv_venv_auto = "source"
+
+[settings.write_targets]
+tools = "~/.config/mise/conf.d/10-tools.toml"
+packages = "~/.config/mise/conf.d/20-packages.toml"
+dotfiles = "~/.config/mise/conf.d/30-dotfiles.toml"
+
+[bootstrap.user]
+login_shell = "/opt/homebrew/bin/fish"

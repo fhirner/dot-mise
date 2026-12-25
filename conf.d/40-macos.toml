@@ -1,0 +1,49 @@
+# macOS preferences matching the current state of fh-mac.
+# Apply with `mise bootstrap macos defaults apply` (Dock/Finder need relaunch to reflect changes).
+
+[bootstrap.settings.macos.dock]
+autohide = true
+autohide_delay = 0.0
+autohide_time_modifier = 0.15
+orientation = "left"
+tilesize = 73
+mru_spaces = false
+show_recents = false
+
+[bootstrap.settings.macos.finder]
+sort_folders_first = true
+preferred_view_style = "list"
+show_pathbar = true
+show_status_bar = true
+
+[bootstrap.settings.macos.keyboard]
+key_repeat = 2
+initial_key_repeat = 15
+press_and_hold = false
+
+[bootstrap.settings.macos.trackpad]
+tap_to_click = true
+
+[bootstrap.settings.macos.defaults."NSGlobalDomain"]
+AppleShowAllExtensions = true
+AppleKeyboardUIMode = 2
+NSAutomaticSpellingCorrectionEnabled = false
+_HIHideMenuBar = false
+"com.apple.mouse.scaling" = 2.0
+
+[bootstrap.settings.macos.defaults."com.apple.finder"]
+FXDefaultSearchScope = "SCcf"
+
+[bootstrap.settings.macos.defaults."com.apple.HIToolbox"]
+AppleFnUsageType = 0
+
+# Touch ID for sudo (survives macOS updates)
+[bootstrap.files."/etc/pam.d/sudo_local"]
+owner = "root"
+group = "wheel"
+mode = "0644"
+content = """
+# sudo_local: local config file which survives system update and is included for sudo
+# uncomment following line to enable Touch ID for sudo
+auth       sufficient     pam_tid.so
+"""

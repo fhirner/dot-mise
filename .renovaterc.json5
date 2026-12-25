@@ -1,0 +1,22 @@
+{
+  $schema: "https://docs.renovatebot.com/renovate-schema.json",
+  extends: ["config:recommended"],
+
+  mise: {
+    // Also scan split conf.d/*.toml files (e.g. conf.d/10-tools.toml).
+    managerFilePatterns: ["config.toml", "conf.d/*.toml"],
+  },
+
+  packageRules: [
+    {
+      description: [
+        "Group mise-managed dev tools into a single PR.",
+        "Wait 3 days after a release so per-arch assets and attestations finish uploading before mise.lock is refreshed.",
+      ],
+      matchManagers: ["mise"],
+      groupName: "mise tools",
+      groupSlug: "mise-tools",
+      minimumReleaseAge: "3 days",
+    },
+  ],
+}

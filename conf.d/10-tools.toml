@@ -1,0 +1,36 @@
+# Dev runtimes & CLIs managed directly by mise (pinned for Renovate).
+# Future `mise use -g` / `mise up --bump` calls keep exact pins (`pin = true` in config.toml).
+
+[tools]
+# Runtimes & package managers
+node = "26.15.1"
+uv = "0.14.0"
+
+# Node-based CLIs (carried over from ~/.config/mise/config.toml)
+"npm:@earendil-works/pi-coding-agent" = "1.11.0"
+"npm:@getpaseo/cli" = "0.22.4"
+
+# Shell & navigation
+fzf = "0.76.0"
+fd = "10.5.2"
+ripgrep = "16.0.0"
+starship = "1.28.1"
+zellij = "0.46.2"
+
+# Editors
+neovim = "0.13.0"
+helix = "25.07.1"
+
+# Data & DevOps CLIs
+jq = "1.8.2"
+yq = "4.55.1"
+gh = "2.108.0"
+k9s = "0.60.0"
+crane = "0.22.1"
+hcloud = "1.72.1"
+rclone = "1.76.1"
+prek = "0.6.2"
+
+# Utilities
+btop = "1.4.8"
+yt-dlp = "2026.12.12"

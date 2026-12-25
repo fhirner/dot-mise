@@ -1,0 +1,5 @@
+.DS_Store
+miserc.local.toml
+mise.local.toml
+conf.d/*.local.toml
+*.bak

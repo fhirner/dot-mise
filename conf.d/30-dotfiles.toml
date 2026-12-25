@@ -1,0 +1,13 @@
+# Dotfiles deployed as symlinks from ./dotfiles/ into $HOME.
+# Preview with `mise dot diff` / apply with `mise dot apply`.
+
+[dotfiles]
+# Shell & prompt
+"~/.config/fish/config.fish" = { source = "../dotfiles/.config/fish/config.fish", mode = "symlink" }
+"~/.config/fish/fish_plugins" = { source = "../dotfiles/.config/fish/fish_plugins", mode = "symlink" }
+"~/.config/fish/conf.d/fzf.fish" = { source = "../dotfiles/.config/fish/conf.d/fzf.fish", mode = "symlink" }
+"~/.config/starship.toml" = { source = "../dotfiles/.config/starship.toml", mode = "symlink" }
+
+# Window management
+"~/.config/yabai/yabairc" = { source = "../dotfiles/.config/yabai/yabairc", mode = "symlink" }
+"~/.config/skhd/skhdrc" = { source = "../dotfiles/.config/skhd/skhdrc", mode = "symlink" }
