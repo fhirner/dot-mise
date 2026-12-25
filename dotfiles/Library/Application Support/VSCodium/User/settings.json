@@ -27,6 +27,7 @@
   "terminal.external.osxExec": "iTerm.app",
   "terminal.integrated.suggest.enabled": false,
   "git.confirmSync": false,
+  "workbench.experimental.modernUI": true,
   "workbench.editorAssociations": {
     "*.md": "vscode.markdown.preview.editor"
   },

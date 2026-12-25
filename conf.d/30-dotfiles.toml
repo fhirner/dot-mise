@@ -13,10 +13,12 @@
 
 # Editors
 "~/Library/Application Support/VSCodium/User/settings.json" = { source = "../dotfiles/Library/Application Support/VSCodium/User/settings.json", mode = "symlink" }
+"~/Library/Application Support/VSCodium/User/extensions.txt" = { source = "../dotfiles/Library/Application Support/VSCodium/User/extensions.txt", mode = "symlink" }
 
 [bootstrap.hooks.post-dotfiles]
-description = "Install missing Fisher plugins from ~/.config/fish/fish_plugins"
-run = """
+description = "Install missing Fisher plugins and VSCodium extensions"
+run = [
+  """
 command -v fish >/dev/null 2>&1 || exit 0
 fish -c '
   test -f ~/.config/fish/fish_plugins || exit 0
@@ -34,4 +36,19 @@ fish -c '
     end
   end
 '
-"""
+""",
+  """
+command -v codium >/dev/null 2>&1 || exit 0
+ext_file="$HOME/Library/Application Support/VSCodium/User/extensions.txt"
+[ -f "$ext_file" ] || exit 0
+installed="$(codium --list-extensions | tr '[:upper:]' '[:lower:]')"
+while IFS= read -r ext || [ -n "$ext" ]; do
+  ext="$(printf '%s' "$ext" | sed 's/#.*//; s/^[[:space:]]*//; s/[[:space:]]*$//')"
+  [ -z "$ext" ] && continue
+  ext_lc="$(printf '%s' "$ext" | tr '[:upper:]' '[:lower:]')"
+  if ! printf '%s\n' "$installed" | grep -qxF "$ext_lc"; then
+    codium --install-extension "$ext"
+  fi
+done < "$ext_file"
+""",
+]

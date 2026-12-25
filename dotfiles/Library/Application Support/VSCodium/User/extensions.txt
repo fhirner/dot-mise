@@ -1,0 +1,6 @@
+# VSCodium extensions installed via mise post-dotfiles hook.
+anthropic.claude-code
+opentofu.vscode-opentofu
+redhat.ansible
+redhat.vscode-yaml
+tamasfe.even-better-toml
