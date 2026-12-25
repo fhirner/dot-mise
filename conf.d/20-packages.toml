@@ -5,7 +5,6 @@
 [bootstrap.brew.taps]
 "asmvik/formulae" = "https://github.com/asmvik/homebrew-formulae.git"
 "mycometg3/qlstephenswift" = "https://github.com/mycometg3/homebrew-qlstephenswift.git"
-"smart-mcp-proxy/mcpproxy" = "https://github.com/smart-mcp-proxy/homebrew-mcpproxy.git"
 "teamookla/speedtest" = "https://github.com/teamookla/homebrew-speedtest.git"
 "unhappychoice/tap" = "https://github.com/unhappychoice/homebrew-tap.git"
 
@@ -43,7 +42,6 @@
 "brew:immich-go" = "latest"
 "brew:iperf3" = "latest"
 "brew:nmap" = "latest"
-"brew:smart-mcp-proxy/mcpproxy/mcpproxy" = "latest"
 "brew:teamookla/speedtest/speedtest" = "latest"
 "brew:unhappychoice/tap/gittype" = "latest"
 
