@@ -20,6 +20,9 @@
 "~/Library/Application Support/VSCodium/User/settings.json" = { source = "../dotfiles/Library/Application Support/VSCodium/User/settings.json", mode = "symlink" }
 "~/Library/Application Support/VSCodium/User/extensions.txt" = { source = "../dotfiles/Library/Application Support/VSCodium/User/extensions.txt", mode = "symlink" }
 
+# CLI aliases
+"~/.local/bin/dog" = { source = "../dotfiles/.local/bin/dog", mode = "symlink" }
+
 [bootstrap.hooks.post-dotfiles]
 description = "Install missing Fisher plugins and VSCodium extensions"
 run = [
