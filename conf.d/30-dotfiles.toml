@@ -11,6 +11,9 @@
 "~/.config/yabai/yabairc" = { source = "../dotfiles/.config/yabai/yabairc", mode = "symlink" }
 "~/.config/skhd/skhdrc" = { source = "../dotfiles/.config/skhd/skhdrc", mode = "symlink" }
 
+# Editors
+"~/Library/Application Support/VSCodium/User/settings.json" = { source = "../dotfiles/Library/Application Support/VSCodium/User/settings.json", mode = "symlink" }
+
 [bootstrap.hooks.post-dotfiles]
 description = "Install missing Fisher plugins from ~/.config/fish/fish_plugins"
 run = """
