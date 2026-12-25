@@ -37,6 +37,7 @@
 "brew:podman" = "latest"
 
 # Networking, media & misc
+"brew:btop" = "latest" # aqua:aristocratos/btop only ships linux builds
 "brew:dog" = "latest"
 "brew:ffmpeg" = "latest"
 "brew:immich-go" = "latest"
