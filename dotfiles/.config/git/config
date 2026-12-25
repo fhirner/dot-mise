@@ -1,0 +1,20 @@
+[user]
+	name = Felix Hirner
+	email = git@futix.eu
+	signingkey = ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIO4cHUF5lfD9uEjt/TzN/BwSSQwgTEShqOsy427C8TPx
+[init]
+	defaultBranch = main
+[alias]
+	st = status
+[core]
+	autocrlf = input
+[safe]
+	directory = /Applications/World of Warcraft/_classic_
+[push]
+	autoSetupRemote = true
+[gpg]
+	format = ssh
+[gpg "ssh"]
+	program = /Applications/1Password.app/Contents/MacOS/op-ssh-sign
+[commit]
+	gpgsign = true

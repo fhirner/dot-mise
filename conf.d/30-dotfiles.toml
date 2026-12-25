@@ -7,6 +7,11 @@
 "~/.config/fish/fish_plugins" = { source = "../dotfiles/.config/fish/fish_plugins", mode = "symlink" }
 "~/.config/starship.toml" = { source = "../dotfiles/.config/starship.toml", mode = "symlink" }
 
+# Git & SSH
+"~/.config/git/config" = { source = "../dotfiles/.config/git/config", mode = "symlink" }
+"~/.config/git/ignore" = { source = "../dotfiles/.config/git/ignore", mode = "symlink" }
+"~/.ssh/config" = { source = "../dotfiles/.ssh/config", mode = "symlink" }
+
 # Window management
 "~/.config/yabai/yabairc" = { source = "../dotfiles/.config/yabai/yabairc", mode = "symlink" }
 "~/.config/skhd/skhdrc" = { source = "../dotfiles/.config/skhd/skhdrc", mode = "symlink" }

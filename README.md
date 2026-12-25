@@ -73,7 +73,7 @@ mise bootstrap packages upgrade         # upgrade brew, brew-cask & mas packages
 
 ## Intentionally excluded
 
-- Secrets & credentials (`.ssh/`, `.gnupg/`, `.aws/`, `.kube/`, `.config/{op,1Password,sops,hcloud,rclone,gh}`, `.claude.json`)
+- Secrets & credentials (`.ssh/{known_hosts,agent,keys}`, `.gnupg/`, `.aws/`, `.kube/`, `.config/{op,1Password,sops,hcloud,rclone,gh}`, `.claude.json`)
 - App caches/state (`.config/herdr-app/{data,telemetry,window.json,...}`, `.config/cmux/cmux.json`, `.config/raycast`)
 - Custom local binary agent (`de.edensky.edid-agent.plist` → `~/.local/bin/edid-agent`)
 - Stale configs (old `.zshrc`, 2020–2023 leftovers)
